@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Desafío Condiciones</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-top: 40px;
+    }
+
+    /* Imagen ejercicio 1 */
+    #miImagen {
+      width: 300px;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+
+    /* Contenedor stickers */
+    .contenedor {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    .sticker-card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .sticker {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    input {
+      margin-top: 10px;
+      width: 60px;
+      padding: 5px;
+      text-align: center;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    #resultado {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Ejercicio 1</h2>
+
+  <img id="miImagen" src="judith.jpg" alt="imagen">
+
+  <h2>Ejercicio 2</h2>
+
+  <div class="contenedor">
+    
+    <div class="sticker-card">
+      <img src="pikachu.jpg" class="sticker">
+      <br>
+      <input type="number" id="sticker1" min="0" value="0">
+    </div>
+
+    <div class="sticker-card">
+      <img src="pizza.jpg" class="sticker">
+      <br>
+      <input type="number" id="sticker2" min="0" value="0">
+    </div>
+
+    <div class="sticker-card">
+      <img src="stich.jpg" class="sticker">
+      <br>
+      <input type="number" id="sticker3" min="0" value="0">
+    </div>
+
+  </div>
+
+  <button id="verificar">Verificar</button>
+
+  <p id="resultado"></p>
+
+
+  <h2>Ejercicio 3</h2>
+
+<div style="margin-top:20px;">
+  <select id="digito1">
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+    <option value="5">5</option>
+    <option value="6">6</option>
+    <option value="7">7</option>
+    <option value="8">8</option>
+    <option value="9">9</option>
+  </select>
+
+  <select id="digito2">
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+    <option value="5">5</option>
+    <option value="6">6</option>
+    <option value="7">7</option>
+    <option value="8">8</option>
+    <option value="9">9</option>
+  </select>
+
+  <select id="digito3">
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+    <option value="5">5</option>
+    <option value="6">6</option>
+    <option value="7">7</option>
+    <option value="8">8</option>
+    <option value="9">9</option>
+  </select>
+</div>
+
+<br>
+
+<button id="ingresar">Ingresar</button>
+
+<p id="resultadoPassword"></p>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
